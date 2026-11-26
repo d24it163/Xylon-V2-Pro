@@ -2,9 +2,12 @@
 .vs/
 **/obj/
 **/bin/Debug/*.pdb
+**/bin/Debug/logs/
 **/bin/Release/
 **/bin/Debug/FinalVerifier.*
 **/bin/Debug/CaptureAssets.*
+**/bin/Debug/VerifyNotifyPopup.*
+*.log
 ~$*.docx
 *.suo
 *.user
