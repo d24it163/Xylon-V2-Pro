@@ -1,0 +1,7 @@
+HARMLESS TEXT SIMULATION: Crypto Wallet Stealer Indicators (NO EXECUTABLE CODE)
+C:\Users\*\AppData\Roaming\Bitcoin\wallet.dat
+C:\Users\*\AppData\Roaming\Ethereum\keystore\
+C:\Users\*\AppData\Roaming\Electrum\wallets\
+SetClipboardData
+EmptyClipboard
+BCryptDecrypt

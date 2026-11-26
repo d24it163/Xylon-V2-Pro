@@ -1,0 +1,10 @@
+HARMLESS TEXT SIMULATION: Process Injection Indicators (NO EXECUTABLE CODE)
+CreateRemoteThread
+VirtualAllocEx
+WriteProcessMemory
+NtCreateThreadEx
+ZwUnmapViewOfSection
+RtlCreateUserThread
+SetWindowsHookEx
+cmd.exe /c powershell -nop -exec bypass -WindowStyle Hidden -EncodedCommand
+http://192.168.66.100:4444/shellcode.dat

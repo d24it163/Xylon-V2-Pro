@@ -1,0 +1,11 @@
+=== WEB & URL SHIELD SAFE TEST STRINGS (COPY & PASTE INTO XYLON URL SCANNER) ===
+(Do NOT open suspicious test URLs in a browser - paste only into Xylon Web & URL Shield)
+
+1. Expected SAFE (Score ~0):
+https://www.google.com
+
+2. Expected MALICIOUS PHISHING (Brand spoof + risky TLD + phish keywords):
+http://secure-paypal-login.account-verify.xyz/update
+
+3. Expected SUSPICIOUS / MALWARE PAYLOAD URL (Raw IP + .exe path + non-standard port):
+http://198.51.100.42:8080/dropper_payload.exe

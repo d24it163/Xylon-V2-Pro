@@ -1,0 +1,15 @@
+# Visual Studio / Build artifacts & Office temp locks
+.vs/
+**/obj/
+**/bin/Debug/*.pdb
+**/bin/Release/
+**/bin/Debug/FinalVerifier.*
+**/bin/Debug/CaptureAssets.*
+~$*.docx
+*.suo
+*.user
+*.tmp
+
+# Local redundant extracted zip backup folders (active code lives in XylonV2-main/)
+1/
+1 (2)/

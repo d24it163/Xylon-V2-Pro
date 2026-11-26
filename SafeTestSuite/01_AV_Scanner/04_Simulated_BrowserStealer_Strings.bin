@@ -1,0 +1,8 @@
+HARMLESS TEXT SIMULATION: Browser Credential Stealer Indicators (NO EXECUTABLE CODE)
+C:\Users\*\AppData\Local\Google\Chrome\User Data\Default\Login Data
+C:\Users\*\AppData\Local\Google\Chrome\User Data\Default\Cookies
+C:\Users\*\AppData\Roaming\Mozilla\Firefox\Profiles\
+CryptUnprotectData
+SQLite3_Open
+GetAsyncKeyState
+SetWindowsHookEx

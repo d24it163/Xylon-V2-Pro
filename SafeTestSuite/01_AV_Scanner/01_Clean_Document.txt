@@ -1,0 +1,3 @@
+This is a completely harmless plain text document created for Xylon V2 testing.
+It contains normal prose with no code, no URLs, and no malware indicators.
+Expected verdict in Threat & Drive Scan: CLEAN (Score 0).

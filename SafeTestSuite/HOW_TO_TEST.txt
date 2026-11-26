@@ -1,0 +1,40 @@
+=== XYLON V2 SAFE TEST SUITE — HOW TO TEST EVERY MODULE ===
+All files in this folder are 100% harmless simulations (no real malware, no network exfiltration).
+
+1. Threat & Drive Scan (Tab 1)
+   - Click "Folder" and select: C:\Users\Dell\Downloads\project\SafeTestSuite\01_AV_Scanner
+   - Expected: 01_Clean_Document.txt = CLEAN (0), 02..06 = MALICIOUS with distinct CARO verdicts.
+   - You can also select a single file from 01_AV_Scanner to test Single File scan.
+
+2. Web & URL Shield (Tab 2)
+   - Open: C:\Users\Dell\Downloads\project\SafeTestSuite\02_Web_URL_Shield\Test_URLs.txt
+   - Copy each test URL and paste into Web & URL Shield -> INSPECT URL (or enable Clipboard Shield).
+
+3. Smart Email Filter (Tab 4)
+   - Click "Browse .EML..." and pick files from:
+     C:\Users\Dell\Downloads\project\SafeTestSuite\03_Smart_Email_Filter
+   - Expected: 01 = SAFE, 02 = HIGH-RISK PHISHING ATTACK, 03 = HIGH-RISK PHISHING ATTACK.
+
+4. PE Header Detective (Tab 7)
+   - Click "Browse..." and pick:
+     C:\Users\Dell\Downloads\project\SafeTestSuite\04_PE_Header_Detective\SafeBenignApp.exe
+   - Click "Inspect Binary" to inspect PE32/PE64 sections & imported kernel32.dll APIs.
+
+5. Live Memory Scanner & Live Network Alerts (Tabs 3, 6, 8)
+   - Double-click: C:\Users\Dell\Downloads\project\SafeTestSuite\05_Live_Memory_and_Network\SafeMemoryAndSocketDemo.exe
+   - Look at the PID it prints in its console window.
+   - Tab 3 (Live Network): Click Refresh Sockets -> see 127.0.0.1:8888 flagged cleanly without internet traffic.
+   - Tab 8 (Live Memory): Pick [PID] SafeMemoryAndSocketDemo, enter "http://" or "XYLON_SAFE_MEMORY_TEST_PATTERN", click Scan Virtual Memory.
+   - Press ENTER in the demo console window when finished testing to exit cleanly.
+
+6. Real-Time Shields (Tab 5 — Always-On Whole-PC Background Guard)
+   - Tab 5 monitors your PC continuously in the background (even while viewing other tabs):
+     * Whole-PC file activity across C:\, D:\, Downloads & Desktop (File Created / Modified / Renamed / Deleted)
+     * Browser downloads anywhere on fixed drives (tracks .crdownload/.part -> final file rename & scans it)
+     * .EML phishing email drops & Network C2 intrusion alerts (merged into Tab 5 feed)
+     * Removable / USB drives: auto-scan is OFF by default; when plugged in, the drive appears in Tab 1 ("Threat & Drive Scan") so you can check and scan drives manually.
+   - Toggle "⚑ Threats & Alerts Only" if you only want to see flagged items instead of all background file activity.
+   - 1-Click Live Demo: Open Tab 5 and click "⚡ Test Live Shield".
+     It drops a harmless simulated threat into %TEMP%\XylonV2_LiveTest -> caught & turns the sidebar shield red, and clicking "Quarantine Flagged" or "Resolve Alerts / Reset Shield" returns the sidebar shield back to green SECURE!
+   - Manual Test: Create, rename, modify, or delete any file in Desktop/Downloads/D:\, or drop a test sample from 01_AV_Scanner to watch Tab 5 react live.
+

@@ -1,0 +1,6 @@
+================================================================================
+EICAR STANDARD ANTI-VIRUS TEST FILE (100% HARMLESS INDUSTRY TEST STRING)
+================================================================================
+X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*
+================================================================================
+Expected verdict: MALICIOUS - EICAR-Test-File (Standard AV Signature) [Score 100]
