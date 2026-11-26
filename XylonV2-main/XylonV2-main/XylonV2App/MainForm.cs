@@ -351,30 +351,21 @@ namespace XylonV2App
             this.Shown += (s, e) =>
             {
                 UpdateSystemHealthStatus();
-                // Initialize engines, quarantine view, watchers, and telemetry asynchronously after window renders
-                Task.Run(() =>
+                // Yield first paint, then initialize modules (including corner Notify banner on UI thread) and async telemetry
+                BeginInvoke(new Action(() =>
                 {
+                    if (IsDisposed) return;
                     InitializeXylonModules();
-                    if (!IsDisposed && IsHandleCreated)
-                    {
-                        try
-                        {
-                            BeginInvoke(new Action(() =>
-                            {
-                                RefreshQuarantineList();
-                                StartRealTimeProtection();
-                                RefreshProcessesDynamically();
-                                RefreshServicesList();
-                                RefreshNetworkConnections();
-                                RefreshStartupItems();
-                                UpdateDashboardCounters();
-                                UpdateSystemHealthStatus();
-                                if (tmrProcessMonitor != null) tmrProcessMonitor.Start();
-                            }));
-                        }
-                        catch { }
-                    }
-                });
+                    RefreshQuarantineList();
+                    StartRealTimeProtection();
+                    RefreshProcessesDynamically();
+                    RefreshServicesList();
+                    RefreshNetworkConnections();
+                    RefreshStartupItems();
+                    UpdateDashboardCounters();
+                    UpdateSystemHealthStatus();
+                    if (tmrProcessMonitor != null) tmrProcessMonitor.Start();
+                }));
             };
         }
 
