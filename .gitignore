@@ -9,6 +9,7 @@
 **/bin/Debug/VerifyNotifyPopup.*
 *.log
 ~$*.docx
+~$*.pptx
 *.suo
 *.user
 *.tmp
